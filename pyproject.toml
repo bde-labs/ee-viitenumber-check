@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ee-viitenumber-check"
+version = "0.1.0"
+description = "Check one saved Estonian reference number using the 7-3-1 check digit."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["estonia", "viitenumber", "check-digit", "reference-number", "banking", "offline"]
+dependencies = []
+
+[project.scripts]
+ee-viitenumber-check = "ee_viitenumber_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/ee-viitenumber-check"
+Repository = "https://github.com/bde-labs/ee-viitenumber-check"
+Issues = "https://github.com/bde-labs/ee-viitenumber-check/issues"
+
+[tool.setuptools]
+packages = ["ee_viitenumber_check"]
